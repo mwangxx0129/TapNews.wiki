@@ -306,6 +306,13 @@ Note:
 
 
 ### 第八周CodeLab2
+  - Pagination
+  - Preference Model
+  - Log precessor
+
+  - Perparation
+    - cp -r week7 week8-codelab2
+
   添加和处理分页请求
   - backend_server -> service.py添加getNewsSummariesForUser方法
   - add operations.py 处理分页请求
