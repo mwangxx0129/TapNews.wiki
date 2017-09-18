@@ -1,5 +1,5 @@
 Welcome to the TapNews wiki!
-Bittiger视频总结
+视频总结
 
 ### 第二周理论课
 Node.js (npm package management)
